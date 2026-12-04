@@ -1,0 +1,7 @@
+@@ What is the difference between data structure and algorithm ??
+
+Data structure -- Simply The way you store and organize data .. 
+for ex: A array is used to store data .. [2,7,1,5] -- this is data structure !!
+
+Algorithm -- Performing operations on that data , to solve one or multiple problems .. 
+ex: when you perform any operaation on that array or data .. like sorting , searching .. thats algorithm
