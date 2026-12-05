@@ -1,17 +1,5 @@
 # pseudocode logic
 
-# FOR i from 0 to n-2
-
-#     Assume the first unsorted number is smallest
-
-#     FOR j from i+1 to n-1
-
-#         IF current number is smaller than smallest number
-
-#             Remember the new smallest position
-
-#     Swap the smallest number with position i
-
 
 array = [5, 3, 8, 1, 4]
 
