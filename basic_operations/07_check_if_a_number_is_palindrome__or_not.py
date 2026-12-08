@@ -15,3 +15,7 @@ if num == reverse:
 
 else:
     print("Not palindrome")
+
+
+# time complexity of this --> O(log10(N)) .. where N is the Given Number
+# space Complexity --> O(1) .. Constant
