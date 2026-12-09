@@ -18,3 +18,6 @@ if num == total:
     print("Armstong Number")
 else:
     print("Not an Armmstrong Number")
+
+# T.C = O(Log n) + O(Log n) ~ O(Log n)
+# S.C = O(1)
