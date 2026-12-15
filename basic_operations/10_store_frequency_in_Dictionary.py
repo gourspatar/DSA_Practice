@@ -31,7 +31,7 @@ n = len(nums)
 for i in range(0, n):
     hash_map[nums[i]] = hash_map.get(nums[i], 0) + 1
 
-# .get(value(if exists), fall back value)
+# .get(value-if exists, fall back value)
 
 # T.C = O(N)
 # S.C = O(N) --> worst case
