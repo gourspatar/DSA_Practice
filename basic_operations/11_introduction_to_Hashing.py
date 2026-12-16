@@ -52,3 +52,19 @@ print(total)
 # -------------- Using Dictionary ---------------
 n = [5, 3, 2, 2, 1, 5, 5, 7, 5, 10]
 m = [10, 111, 1, 9, 5, 67, 2]
+
+freq_map = {}
+total = 0
+
+for i in range(0, len(n)):  # this is for storing the freq in freq map
+    if n[i] in freq_map:
+        freq_map[n[i]] += 1
+    else:
+        freq_map[n[i]] = 1
+
+for i in range(0, len(m)):  # and this is for fetching the freq from freq map
+    if i in freq_map:
+        total += freq_map[i]
+        # print(freq_map[i])
+
+print(total)
