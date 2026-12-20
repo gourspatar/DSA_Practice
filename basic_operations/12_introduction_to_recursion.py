@@ -1,5 +1,5 @@
 # Two Types Of Recursion ..
-#  Head Recursion -->
+#  Head Recursion --> you do the task befoce calling the function
 
 # c = 0
 
@@ -18,7 +18,7 @@
 
 # namecall()
 
-# Tail Recursion ->
+# Tail Recursion -> you call the function first the do the task (can be printing something)
 
 c = 0
 
